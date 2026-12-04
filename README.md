@@ -1,3 +1,26 @@
+<!-- markframe:start -->
+<p align="center">
+  <img src="./brand/readme/hero.svg" width="100%" alt="Header"/>
+</p>
+
+<p align="center">
+  <a href="docs/user/README.md"><img src="./brand/readme/nav-quickstart.svg" alt="Quickstart"/></a>&nbsp;
+  <a href="docs/DESIGN.md"><img src="./brand/readme/nav-design.svg" alt="Design"/></a>&nbsp;
+  <a href="ROADMAP.md"><img src="./brand/readme/nav-roadmap.svg" alt="Roadmap"/></a>&nbsp;
+  <a href="https://github.com/ciphertls-io/core"><img src="./brand/readme/nav-core-engine.svg" alt="Core Engine"/></a>
+</p>
+
+<p align="center">
+  <a href="#intended-behavior"><img src="./brand/readme/card-artifact-graded-lessons.svg" width="48.8%" alt="Artifact-Graded Lessons"/></a>&nbsp;
+  <a href="#completion-that-knows-your-release-mockup-of-the-m4-shell-tutor"><img src="./brand/readme/card-release-aware-completion.svg" width="48.8%" alt="Release-Aware Completion"/></a>
+  <br/>
+  <a href="docs/DESIGN.md"><img src="./brand/readme/card-design-roadmap.svg" width="48.8%" alt="Design &amp; Roadmap"/></a>&nbsp;
+  <a href="https://github.com/ciphertls-io/core"><img src="./brand/readme/card-powered-by-ciphertls-io-core.svg" width="48.8%" alt="Powered by ciphertls-io/core"/></a>
+</p>
+
+---
+<!-- markframe:end -->
+
 # openssl-workshop
 
 Program priority (2026-11-12): the first delivery is the core/terminal documentation companion

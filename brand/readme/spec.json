@@ -1,0 +1,142 @@
+{
+  "palette": "spectral-navy",
+  "palette_overrides": {
+    "bg": "#0c0a21",
+    "card": "#141133",
+    "subcard": "#1c1848",
+    "chip": "#221d54",
+    "border": "#2e2968",
+    "border_light": "#4a458c",
+    "fg": "#f4f2fa",
+    "muted": "#b8b5d4",
+    "dim": "#8a86ad",
+    "cyan": "#ebae45",
+    "blue": "#a6a9ec",
+    "violet": "#7b79cf",
+    "teal": "#5fd49a",
+    "amber": "#fbe08c",
+    "coral": "#e87966"
+  },
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "OpenSSL Workshop",
+    "eyebrow": "GRADED LABS  \u00b7  PINNED RELEASES",
+    "mark": {
+      "svg_file": "../nautilus.svg",
+      "preserve_colors": true,
+      "tile_from": "#241f5e",
+      "tile_to": "#120f36",
+      "tile_border": "#4a458c"
+    },
+    "headline": [
+      "Real keys & chains.",
+      "Graded on artifacts."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": [
+      "Hands-on OpenSSL labs citing the exact release manual you pick.",
+      "Sandboxed runs with drift checks whenever upstream docs shift."
+    ],
+    "chips": [
+      {
+        "label": "Pinned Sandboxes",
+        "accent": "cyan"
+      },
+      {
+        "label": "Artifact Grader",
+        "accent": "teal"
+      },
+      {
+        "label": "Drift Checked",
+        "accent": "blue"
+      }
+    ],
+    "schematic": {
+      "title": "LAB VERIFICATION",
+      "left": {
+        "title": "SANDBOX",
+        "sub": "real openssl"
+      },
+      "center": {
+        "title": "ARTIFACT",
+        "sub1": "cert / key",
+        "sub2": "real verify"
+      },
+      "right": {
+        "title": "PASS",
+        "sub": "cited"
+      },
+      "status": "scaffold \u00b7 later scope after M6",
+      "status_accent": "amber"
+    }
+  },
+  "nav": [
+    {
+      "label": "Quickstart",
+      "url": "docs/user/README.md",
+      "accent": "cyan"
+    },
+    {
+      "label": "Design",
+      "url": "docs/DESIGN.md",
+      "accent": "blue"
+    },
+    {
+      "label": "Roadmap",
+      "url": "ROADMAP.md",
+      "accent": "teal"
+    },
+    {
+      "label": "Core Engine",
+      "url": "https://github.com/ciphertls-io/core",
+      "accent": "amber"
+    }
+  ],
+  "cards": [
+    {
+      "eyebrow": "LABS  \u00b7  M0 TARGET",
+      "title": "Artifact-Graded Lessons",
+      "accent": "cyan",
+      "url": "#intended-behavior",
+      "lines": [
+        "Grades the keys, CSRs, and certificate chains you",
+        "actually produce \u2014 never brittle terminal regexes."
+      ],
+      "footer": "REAL OPENSSL IN SANDBOX"
+    },
+    {
+      "eyebrow": "SHELL TUTOR  \u00b7  M4",
+      "title": "Release-Aware Completion",
+      "accent": "blue",
+      "url": "#completion-that-knows-your-release-mockup-of-the-m4-shell-tutor",
+      "lines": [
+        "Tab-completes flags from your release manual and",
+        "flags removed options like OpenSSL 3.x ENGINE."
+      ],
+      "footer": "CITED PER OPTION"
+    },
+    {
+      "eyebrow": "ARCHITECTURE  \u00b7  SCOPE",
+      "title": "Design & Roadmap",
+      "accent": "teal",
+      "url": "docs/DESIGN.md",
+      "lines": [
+        "Later scope after M6 companion; first lesson tracks",
+        "core M0 pinned release images and shared checks."
+      ],
+      "footer": "ROADMAP.MD  \u00b7  DOCS/PHASES.MD"
+    },
+    {
+      "eyebrow": "SHARED ENGINE  \u00b7  GO MODULE",
+      "title": "Powered by ciphertls-io/core",
+      "accent": "amber",
+      "url": "https://github.com/ciphertls-io/core",
+      "lines": [
+        "Imports versioned manual corpora, release images,",
+        "and verification rules pinned directly from core."
+      ],
+      "footer": "INDEPENDENT TRIBUTE  \u00b7  APACHE-2.0"
+    }
+  ]
+}
