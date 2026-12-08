@@ -17,11 +17,29 @@
     "amber": "#fbe08c",
     "coral": "#e87966"
   },
+  "light_palette": "warm-paper",
+  "light_palette_overrides": {
+    "bg": "#faf8f5",
+    "card": "#ffffff",
+    "subcard": "#f3f0eb",
+    "chip": "#ece7df",
+    "border": "#dcd5ca",
+    "border_light": "#c5bdb0",
+    "fg": "#1a1638",
+    "muted": "#4b4668",
+    "dim": "#6e698a",
+    "cyan": "#9a6008",
+    "blue": "#4338ca",
+    "violet": "#6d28d9",
+    "teal": "#0f766e",
+    "amber": "#b45309",
+    "coral": "#c2410c"
+  },
   "attribution": false,
   "divider": true,
   "hero": {
     "wordmark": "OpenSSL Workshop",
-    "eyebrow": "GRADED LABS  \u00b7  PINNED RELEASES",
+    "eyebrow": "GRADED LABS  ·  PINNED RELEASES",
     "mark": {
       "svg_file": "../nautilus-animated.svg",
       "preserve_colors": true,
@@ -69,7 +87,7 @@
         "title": "PASS",
         "sub": "cited"
       },
-      "status": "scaffold \u00b7 later scope after M6",
+      "status": "scaffold · later scope after core M0",
       "status_accent": "amber",
       "status_pulse": true
     }
@@ -98,18 +116,18 @@
   ],
   "cards": [
     {
-      "eyebrow": "LABS  \u00b7  M0 TARGET",
+      "eyebrow": "LABS  ·  M0 TARGET",
       "title": "Artifact-Graded Lessons",
       "accent": "cyan",
       "url": "#intended-behavior",
       "lines": [
         "Grades the keys, CSRs, and certificate chains you",
-        "actually produce \u2014 never brittle terminal regexes."
+        "actually produce — never brittle terminal regexes."
       ],
       "footer": "REAL OPENSSL IN SANDBOX"
     },
     {
-      "eyebrow": "SHELL TUTOR  \u00b7  M4",
+      "eyebrow": "SHELL TUTOR  ·  M4",
       "title": "Release-Aware Completion",
       "accent": "blue",
       "url": "#completion-that-knows-your-release-mockup-of-the-m4-shell-tutor",
@@ -120,18 +138,18 @@
       "footer": "CITED PER OPTION"
     },
     {
-      "eyebrow": "ARCHITECTURE  \u00b7  SCOPE",
+      "eyebrow": "ARCHITECTURE  ·  SCOPE",
       "title": "Design & Roadmap",
       "accent": "teal",
       "url": "docs/DESIGN.md",
       "lines": [
-        "Later scope after M6 companion; first lesson tracks",
+        "Later scope after companion; first lesson tracks",
         "core M0 pinned release images and shared checks."
       ],
-      "footer": "ROADMAP.MD  \u00b7  DOCS/PHASES.MD"
+      "footer": "ROADMAP.MD  ·  DOCS/PHASES.MD"
     },
     {
-      "eyebrow": "SHARED ENGINE  \u00b7  GO MODULE",
+      "eyebrow": "SHARED ENGINE  ·  CORE GO SDK",
       "title": "Powered by ciphertls-io/core",
       "accent": "amber",
       "url": "https://github.com/ciphertls-io/core",
@@ -139,7 +157,159 @@
         "Imports versioned manual corpora, release images,",
         "and verification rules pinned directly from core."
       ],
-      "footer": "INDEPENDENT TRIBUTE  \u00b7  APACHE-2.0"
+      "footer": "INDEPENDENT TRIBUTE  ·  APACHE-2.0"
     }
-  ]
+  ],
+  "blocks": {
+    "workshop-scaffold-callout": {
+      "type": "callout",
+      "variant": "notice",
+      "kind": "warning",
+      "badge": "SCAFFOLD · PLANNED SCOPE",
+      "title": "No working release is claimed — examples below illustrate planned behavior",
+      "lines": "Companion delivery (core + aitls) ships first per DR-008. OpenSSL Workshop remains later scope and its first graded lesson depends on core M0 pinned release containers.",
+      "cta": "SETUP GAPS ↗",
+      "url": "docs/setup-review.md"
+    },
+    "workshop-flow": {
+      "type": "diagram",
+      "variant": "schematic",
+      "title": "PLANNED ARTIFACT-GRADED LESSON LOOP",
+      "caption": "FIG 1 — REAL OPENSSL IN A PINNED SANDBOX GRADED ON ARTIFACTS, NEVER TERMINAL REGEXES",
+      "nodes": [
+        {
+          "title": "PICK RELEASE",
+          "sub1": "OpenSSL 4.1 / 3.5",
+          "sub2": "cited manual",
+          "accent": "cyan",
+          "arrow_label": "PIN"
+        },
+        {
+          "title": "SANDBOX RUN",
+          "sub1": "real openssl",
+          "sub2": "keys & chains",
+          "accent": "blue",
+          "arrow_label": "MAKE"
+        },
+        {
+          "title": "ARTIFACT GRADE",
+          "sub1": "real verify",
+          "sub2": "manual citation",
+          "accent": "violet",
+          "highlight": true,
+          "arrow_label": "CHECK"
+        },
+        {
+          "title": "DRIFT RETEST",
+          "sub1": "snapshot diff",
+          "sub2": "flag for review",
+          "accent": "teal"
+        }
+      ],
+      "status": "planned M0–M4 loop · depends on ciphertls-io/core pinned images",
+      "status_accent": "amber",
+      "status_pulse": true
+    },
+    "workshop-lesson-mockup": {
+      "type": "code",
+      "variant": "terminal",
+      "title": "workshop · M0 target mockup · OpenSSL 4.1.0 (pinned image)",
+      "status": "MOCKUP · PLANNED M0",
+      "status_accent": "amber",
+      "caption": "MOCKUP 1 — PKI BASICS · LESSON 3 OF 5 · VERIFY LEAF.PEM WITH INTERMEDIATE",
+      "copy_fallback": false,
+      "entries": [
+        {
+          "kind": "cmd",
+          "text": "workshop lesson run pki-basics/03-chain --version 4.1"
+        },
+        {
+          "kind": "out",
+          "marker": "·",
+          "accent": "cyan",
+          "text": "Goal: Verify leaf.pem against root.pem, supplying the intermediate."
+        },
+        {
+          "kind": "out",
+          "marker": "·",
+          "accent": "dim",
+          "text": "Read: openssl-verify(1) OPTIONS: -CAfile, -untrusted"
+        },
+        {
+          "kind": "sep"
+        },
+        {
+          "kind": "cmd",
+          "text": "openssl verify -CAfile root.pem leaf.pem"
+        },
+        {
+          "kind": "out",
+          "marker": "✗",
+          "accent": "coral",
+          "text": "error 20 at 0 depth lookup: unable to get local issuer certificate"
+        },
+        {
+          "kind": "out",
+          "marker": "!",
+          "accent": "amber",
+          "text": "Not yet — root.pem signed int.pem, not leaf.pem. See -untrusted."
+        },
+        {
+          "kind": "sep"
+        },
+        {
+          "kind": "cmd",
+          "text": "openssl verify -CAfile root.pem -untrusted int.pem leaf.pem"
+        },
+        {
+          "kind": "out",
+          "marker": "✓",
+          "accent": "teal",
+          "text": "leaf.pem: OK — check 1 & check 2 passed on 4.1.0 (and 3.5.9)"
+        }
+      ]
+    },
+    "workshop-completion-table": {
+      "type": "table",
+      "variant": "spec",
+      "caption": "MOCKUP 2 — M4 SHELL TUTOR · RELEASE-AWARE COMPLETION FOR OPENSSL REQ -NEW -KEY LEAF.KEY",
+      "columns": [
+        { "label": "Flag (OpenSSL 4.1.0)", "style": "mono" },
+        { "label": "Manual Description", "style": "sans" },
+        { "label": "Release Citation", "align": "right", "style": "status" }
+      ],
+      "rows": [
+        [
+          { "text": "-subj <arg>", "sub": "request subject" },
+          "Set or modify the subject of the request",
+          { "text": "openssl-req(1)", "accent": "blue" }
+        ],
+        [
+          { "text": "-addext <ext>", "sub": "key=value" },
+          "Add X.509 extension to request",
+          { "text": "openssl-req(1)", "accent": "blue" }
+        ],
+        [
+          { "text": "-not_before <date>", "sub": "validity start" },
+          "Set certificate validity start time",
+          { "text": "openssl-req(1)", "accent": "blue" }
+        ],
+        [
+          { "text": "-not_after <date>", "sub": "validity end" },
+          "Set certificate validity end time",
+          { "text": "openssl-req(1)", "accent": "blue" }
+        ],
+        [
+          { "text": "-x509", "sub": "self-signed cert" },
+          "Output a certificate instead of a CSR",
+          { "text": "openssl-req(1)", "accent": "blue" }
+        ],
+        [
+          { "text": "-keygen_engine <id>", "sub": "removed in 4.1.0" },
+          "Removed with OpenSSL ENGINE support",
+          { "text": "LAST IN 3.X", "accent": "coral", "badge": true }
+        ]
+      ]
+    }
+  }
 }
