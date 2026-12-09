@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="318" viewBox="0 0 860 318" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="317" rx="10" fill="#0c0a21" stroke="#2e2968" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <rect x="0.5" y="0.5" width="819" height="34" rx="6" fill="#1c1848" stroke="#2e2968"/>
+    <text x="14" y="21" fill="#ebae45" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">$</text>
+    <text x="28" y="21" fill="#b8b5d4" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">WORKSHOP · M0 TARGET MOCKUP · OPENSSL 4.1.0 (PINNED IMAGE)</text>
+    <rect x="666.5" y="6.5" width="141" height="21" rx="10.5" fill="#141133" stroke="#2e2968"/>
+    <text x="737.0" y="20.5" text-anchor="middle" fill="#fbe08c" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">MOCKUP · PLANNED M0</text>
+    <text x="14" y="61" fill="#ebae45" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">$</text>
+    <text x="30" y="61" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#f4f2fa" font-weight="600">workshop</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">lesson</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">run</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#ebae45">pki-basics/03-chain</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#a6a9ec">--version</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">4.1</tspan></text>
+    <text x="14" y="85" fill="#ebae45" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">·</text>
+    <text x="30" y="85" fill="#ebae45" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" xml:space="preserve">Goal:&#160;Verify&#160;leaf.pem&#160;against&#160;root.pem,&#160;supplying&#160;the&#160;intermediate.</text>
+    <text x="14" y="105" fill="#8a86ad" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">·</text>
+    <text x="30" y="105" fill="#8a86ad" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" xml:space="preserve">Read:&#160;openssl-verify(1)&#160;OPTIONS:&#160;-CAfile,&#160;-untrusted</text>
+    <line x1="14" y1="114.5" x2="806" y2="114.5" stroke="#2e2968" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14" y="139" fill="#ebae45" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">$</text>
+    <text x="30" y="139" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#f4f2fa" font-weight="600">openssl</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">verify</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#a6a9ec">-CAfile</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">root.pem</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">leaf.pem</tspan></text>
+    <text x="14" y="163" fill="#e87966" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">✗</text>
+    <text x="30" y="163" fill="#e87966" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" xml:space="preserve">error&#160;20&#160;at&#160;0&#160;depth&#160;lookup:&#160;unable&#160;to&#160;get&#160;local&#160;issuer&#160;certificate</text>
+    <text x="14" y="183" fill="#fbe08c" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">!</text>
+    <text x="30" y="183" fill="#fbe08c" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" xml:space="preserve">Not&#160;yet&#160;—&#160;root.pem&#160;signed&#160;int.pem,&#160;not&#160;leaf.pem.&#160;See&#160;-untrusted.</text>
+    <line x1="14" y1="192.5" x2="806" y2="192.5" stroke="#2e2968" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14" y="217" fill="#ebae45" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">$</text>
+    <text x="30" y="217" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#f4f2fa" font-weight="600">openssl</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">verify</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#a6a9ec">-CAfile</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">root.pem</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#a6a9ec">-untrusted</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">int.pem</tspan><tspan fill="#f4f2fa">&#160;</tspan><tspan fill="#f4f2fa">leaf.pem</tspan></text>
+    <text x="14" y="241" fill="#5fd49a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">✓</text>
+    <text x="30" y="241" fill="#5fd49a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" xml:space="preserve">leaf.pem:&#160;OK&#160;—&#160;check&#160;1&#160;&amp;&#160;check&#160;2&#160;passed&#160;on&#160;4.1.0&#160;(and&#160;3.5.9)</text>
+    <line x1="0" y1="254.5" x2="820" y2="254.5" stroke="#2e2968" stroke-width="1"/>
+    <text x="14" y="276" fill="#8a86ad" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">MOCKUP 1 — PKI BASICS · LESSON 3 OF 5 · VERIFY LEAF.PEM WITH INTERMEDIATE</text>
+  </g>
+</svg>

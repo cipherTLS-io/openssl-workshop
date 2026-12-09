@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="449" rx="10" fill="#0c0a21" stroke="#2e2968" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <rect x="0.5" y="0.5" width="819" height="34" rx="6" fill="#1c1848" stroke="#2e2968"/>
+    <text x="14.0" y="21" text-anchor="start" fill="#b8b5d4" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">FLAG (OPENSSL 4.1.0)</text>
+    <text x="277.0" y="21" text-anchor="start" fill="#b8b5d4" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">MANUAL DESCRIPTION</text>
+    <text x="806.0" y="21" text-anchor="end" fill="#b8b5d4" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0">RELEASE CITATION</text>
+    <text x="14.0" y="62" text-anchor="start" fill="#f4f2fa" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">-subj &lt;arg&gt;</text>
+    <text x="14.0" y="81" text-anchor="start" fill="#8a86ad" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">request subject</text>
+    <text x="277.0" y="72" text-anchor="start" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Set or modify the subject of the request</text>
+    <circle cx="696.2" cy="68.5" r="3" fill="#a6a9ec"/>
+    <text x="806.0" y="72" text-anchor="end" fill="#a6a9ec" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">openssl-req(1)</text>
+    <line x1="0" y1="96.5" x2="820" y2="96.5" stroke="#2e2968" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14.0" y="120" text-anchor="start" fill="#f4f2fa" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">-addext &lt;ext&gt;</text>
+    <text x="14.0" y="139" text-anchor="start" fill="#8a86ad" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">key=value</text>
+    <text x="277.0" y="130" text-anchor="start" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Add X.509 extension to request</text>
+    <circle cx="696.2" cy="126.5" r="3" fill="#a6a9ec"/>
+    <text x="806.0" y="130" text-anchor="end" fill="#a6a9ec" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">openssl-req(1)</text>
+    <line x1="0" y1="154.5" x2="820" y2="154.5" stroke="#2e2968" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14.0" y="178" text-anchor="start" fill="#f4f2fa" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">-not_before &lt;date&gt;</text>
+    <text x="14.0" y="197" text-anchor="start" fill="#8a86ad" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">validity start</text>
+    <text x="277.0" y="188" text-anchor="start" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Set certificate validity start time</text>
+    <circle cx="696.2" cy="184.5" r="3" fill="#a6a9ec"/>
+    <text x="806.0" y="188" text-anchor="end" fill="#a6a9ec" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">openssl-req(1)</text>
+    <line x1="0" y1="212.5" x2="820" y2="212.5" stroke="#2e2968" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14.0" y="236" text-anchor="start" fill="#f4f2fa" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">-not_after &lt;date&gt;</text>
+    <text x="14.0" y="255" text-anchor="start" fill="#8a86ad" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">validity end</text>
+    <text x="277.0" y="246" text-anchor="start" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Set certificate validity end time</text>
+    <circle cx="696.2" cy="242.5" r="3" fill="#a6a9ec"/>
+    <text x="806.0" y="246" text-anchor="end" fill="#a6a9ec" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">openssl-req(1)</text>
+    <line x1="0" y1="270.5" x2="820" y2="270.5" stroke="#2e2968" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14.0" y="294" text-anchor="start" fill="#f4f2fa" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">-x509</text>
+    <text x="14.0" y="313" text-anchor="start" fill="#8a86ad" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">self-signed cert</text>
+    <text x="277.0" y="304" text-anchor="start" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Output a certificate instead of a CSR</text>
+    <circle cx="696.2" cy="300.5" r="3" fill="#a6a9ec"/>
+    <text x="806.0" y="304" text-anchor="end" fill="#a6a9ec" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">openssl-req(1)</text>
+    <line x1="0" y1="328.5" x2="820" y2="328.5" stroke="#2e2968" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14.0" y="352" text-anchor="start" fill="#f4f2fa" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">-keygen_engine &lt;id&gt;</text>
+    <text x="14.0" y="371" text-anchor="start" fill="#8a86ad" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">removed in 4.1.0</text>
+    <text x="277.0" y="362" text-anchor="start" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Removed with OpenSSL ENGINE support</text>
+    <rect x="712.5" y="347.5" width="93" height="21" rx="10.5" fill="#1c1848" stroke="#2e2968"/>
+    <text x="759.0" y="362" text-anchor="middle" fill="#e87966" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">LAST IN 3.X</text>
+    <line x1="0" y1="386.5" x2="820" y2="386.5" stroke="#2e2968" stroke-width="1"/>
+    <text x="14" y="408" fill="#8a86ad" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">MOCKUP 2 — M4 SHELL TUTOR · RELEASE-AWARE COMPLETION FOR OPENSSL REQ -NEW -KEY LEAF.KEY</text>
+  </g>
+</svg>
