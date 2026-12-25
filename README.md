@@ -113,9 +113,10 @@ Direction: `ROADMAP.md`. Design: `docs/DESIGN.md`. Decisions: `docs/decisions/`.
 | `docs/` | design, phases, decisions |
 | `hack/` | `check.sh` (scrub) and the acceptance gates |
 
-The corpus, the release images and the checks come from
-[ciphertls-io/core](https://github.com/ciphertls-io/core), imported as a Go module
-and pinned to a release.
+The corpus, release images, and checks come from
+[ciphertls-io/core](https://github.com/ciphertls-io/core) (`ciphertls-core` standalone Rust engine
+consumed via its stdlib-only `CGO_ENABLED=0` Go SDK `github.com/ciphertls-io/core/bindings/go`,
+`DR-010`).
 
 ## Contributing
 
